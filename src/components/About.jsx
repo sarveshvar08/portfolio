@@ -38,17 +38,27 @@ export default function About() {
               Whether I'm developing AI-powered applications, designing modern web experiences, or working with microcontrollers and sensors, my goal is to create technology that is innovative, intuitive, and meaningful.
             </p>
 
-            <div className="flex flex-wrap items-center gap-6 md:gap-12 pt-6">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 pt-6">
               <div>
                 <h4 className="text-4xl font-black text-white">3+</h4>
                 <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">Years Exp.</p>
               </div>
-              <div className="hidden sm:block w-px h-12 bg-white/10"></div>
               <div>
                 <h4 className="text-4xl font-black text-white">30+</h4>
                 <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">Projects</p>
               </div>
-              <div className="hidden sm:block w-px h-12 bg-white/10"></div>
+              <div>
+                <h4 className="text-4xl font-black text-white">50+</h4>
+                <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">LeetCode Solved</p>
+              </div>
+              <div>
+                <h4 className="text-4xl font-black text-white">15+</h4>
+                <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">Certificates</p>
+              </div>
+              <div>
+                <h4 className="text-4xl font-black text-white">20+</h4>
+                <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">Events Participated</p>
+              </div>
               <div>
                 <h4 className="text-4xl font-black text-white">100%</h4>
                 <p className="text-xs text-gray-500 font-semibold mt-2 uppercase tracking-wider">Commitment</p>
